@@ -40,7 +40,7 @@ function App() {
       headers: { Authorization: `Bearer ${token}` },
     });
     const data = await res.json();
-    alert(data.message || "Authentication failed");
+    alert(data.message || "Auth failed");
   }
 
   function logout() {
@@ -50,7 +50,7 @@ function App() {
 
   return (
     <div className="container">
-      <h1 className="logo">Shadow<span>Vault</span></h1>
+      <h1 className="logo">Frost<span>Vault</span></h1>
       <h3 className="subtitle">Secure Access Zone</h3>
 
       {view === "signup" && (
@@ -102,7 +102,7 @@ function App() {
       {view === "home" && (
         <div className="home-card">
           <h3>{message}</h3>
-          <p>Your encrypted data vault is now open.</p>
+          <p>Your encrypted vault is open.</p>
           <div className="button-group">
             <button onClick={checkAuth}>Validate Token</button>
             <button className="logout" onClick={logout}>Logout</button>
